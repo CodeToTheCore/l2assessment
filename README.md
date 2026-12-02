@@ -1,3 +1,5 @@
+![l2assessment banner](docs/banner.png)
+
 # Customer Inbox Triage App
 
 ## Changes in this fork
